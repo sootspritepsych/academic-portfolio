@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Who Is an Autism Specialist?",
+    "subtitle": "Identity Among U.S. Autism Evaluators",
+    "year": "2026",
+    "conference": "APA Convention · Washington, DC",
+    "authors": "Kilburn, C., Njoku, S., Lozano, I., Castillo-Martinez, G., Johnson, M., & Mire, S.",
+    "pdf": "assets/autism-specialist.pdf",
+    "preview": "assets/autism-specialist.webp",
+    "featured": true
+  },
+  {
+    "title": "Cultural Identity, Humility, and Perceptions of Integrating Culture into Autism Evaluations",
+    "subtitle": "",
+    "year": "2026",
+    "conference": "APA Convention · Washington, DC",
+    "authors": "Martinez, N. M., Saldana, A., Grimes, E., Eisenhut, A. M., Honaker, M. G., Njoku, S., Kilburn, C., & Mire, S. S.",
+    "pdf": "assets/cultural-humility.pdf",
+    "preview": "assets/cultural-humility.webp",
+    "featured": false
+  },
+  {
+    "title": "What Matters Most?",
+    "subtitle": "Evaluators’ Views on Autism Assessment in Schools",
+    "year": "2026",
+    "conference": "APA Convention · Washington, DC",
+    "authors": "Spyers, A., Grimes, E., Eisenhut, A., Courreges, A., Kilburn, C., Pechacek, A., & Mire, S.",
+    "pdf": "assets/what-matters-most.pdf",
+    "preview": "assets/what-matters-most.webp",
+    "featured": false
+  },
+  {
+    "title": "What Currently Works",
+    "subtitle": "A Review of Elementary School Autism Interventions",
+    "year": "2026",
+    "conference": "APA Convention · Washington, DC",
+    "authors": "Blaies LeCrone, C., Reynolds, V., Kilburn, C., & Hodges, T.",
+    "pdf": "assets/interventions.pdf",
+    "preview": "assets/interventions.webp",
+    "featured": false
+  },
+  {
+    "title": "Centering Families in Autism Evaluations",
+    "subtitle": "Provider, Setting, and Contextual Variability",
+    "year": "2026",
+    "conference": "INSAR Annual Meeting · Prague, Czech Republic",
+    "authors": "Spyers, A., Eisenhut, A., Hollinger, C., Reynolds, V., Kilburn, C., & Mire, S.",
+    "pdf": "assets/centering-families.pdf",
+    "preview": "assets/centering-families.webp",
+    "featured": false
+  },
+  {
+    "title": "Preliminary Results of an Abbreviated, 5-Week “keepin’ it REAL” Drug Prevention Program for 8th Graders",
+    "subtitle": "",
+    "year": "2025",
+    "conference": "Society of Pediatric Psychology Annual Conference · Phoenix, AZ",
+    "authors": "Contreras-Muñoz, J., Pechacek, A., Kilburn, C., Koita, F., Petitt, K., Luers, T., Beaujean, A. A., Limbers, C. A., Hodges, T., & Ryan-Pettes, S. R.",
+    "pdf": "assets/keepin-it-real.pdf",
+    "preview": "assets/keepin-it-real.webp",
+    "featured": false
+  }
+]
