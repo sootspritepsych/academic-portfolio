@@ -62,6 +62,22 @@ const favoriteArticles=[
     "note": "Explores the history of autism, the emergence of the neurodiversity movement, and changing understandings of autistic people.",
     "url": "https://books.google.com/books?vid=ISBN9781583334676",
     "type": "book"
+  },
+  {
+    "title": "Autistic Community and the Neurodiversity Movement: Stories from the Frontline",
+    "authors": "Steven K. Kapp (Ed.) (2020) · Palgrave Macmillan",
+    "topic": "Book · Neurodiversity & advocacy · Open access",
+    "note": "Documents the history of the neurodiversity movement through firsthand accounts of autistic community members and activists.",
+    "url": "https://doi.org/10.1007/978-981-13-8437-0",
+    "type": "book"
+  },
+  {
+    "title": "Female Autism Phenotype",
+    "authors": "Siracusano, Marcovecchio, Carloni, Riccioni, & Mazzone (2024) · Autism Spectrum Disorder: Understanding the Female Phenotype",
+    "topic": "Book chapter · Autism identification & camouflaging",
+    "note": "Examines sex and gender differences in autism presentation, diagnostic biases, and camouflaging that may contribute to delayed or missed identification.",
+    "url": "https://doi.org/10.1007/978-3-031-62072-0_2",
+    "type": "chapter"
   }
 ];
 const readingShelf=document.getElementById('favorite-articles');
@@ -77,7 +93,7 @@ if(favoriteArticles.length===0){
     const title=document.createElement('h3');title.textContent=entry.title;
     const source=document.createElement('p');source.textContent=entry.authors||'';
     const note=document.createElement('p');note.textContent=entry.note||'';
-    const link=document.createElement('a');link.href=entry.url;link.target='_blank';link.rel='noopener noreferrer';link.className='btn secondary';link.textContent=entry.type==='book'?'Explore book ↗':'Read article ↗';
+    const link=document.createElement('a');link.href=entry.url;link.target='_blank';link.rel='noopener noreferrer';link.className='btn secondary';link.textContent=entry.type==='book'?'Explore book ↗':entry.type==='chapter'?'Read chapter ↗':'Read article ↗';
     card.append(meta,title,source,note,link);readingShelf.append(card);
   }
 }
